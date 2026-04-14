@@ -37,7 +37,6 @@ export default function HillClimbingSection({ onComplete }: HillClimbingSectionP
     return count
   }
 
-  const currentScore = evaluate(currentState)
   const maxScore = 8
 
   const steps = [

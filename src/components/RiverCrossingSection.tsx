@@ -34,7 +34,6 @@ export default function RiverCrossingSection({ onComplete }: RiverCrossingSectio
 
   const moveItem = (item: string) => {
     const from = state.boatOnLeft ? state.left : state.right
-    const to = state.boatOnLeft ? state.right : state.left
 
     if (!from.includes(item)) {
       setMessage('이 항목은 현재 배가 있는 쪽에 없습니다!')
